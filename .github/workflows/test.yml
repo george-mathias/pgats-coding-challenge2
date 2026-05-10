@@ -2,9 +2,9 @@ name: Testes Automatizados
 
 on:
   push:
-    branches: [ main, develop ]
+    branches: [ main, develop, com-github-actions ]
   pull_request:
-    branches: [ main, develop ]
+    branches: [ main, develop, com-github-actions ]
 
 jobs:
   test:
